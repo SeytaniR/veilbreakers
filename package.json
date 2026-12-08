@@ -1,0 +1,17 @@
+{
+  "name": "veilbreakers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Veilbreakers - Dark Pulp supernatural idle card roguelite built with strict ECS and ES6 modules.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:playstore": "node scripts/build-playstore.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

@@ -1,0 +1,335 @@
+/* Adaptive Fluid Layout: Mobile Portrait, Mobile Landscape, Desktop */
+.vb-shell {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100dvh;
+  width: 100%;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  background: radial-gradient(circle at top, #181522 0%, var(--bg-obsidian) 70%);
+}
+
+.vb-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--bg-paper);
+  border-bottom: 2px solid var(--ink-border);
+}
+
+.vb-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vb-brand__title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-bone);
+  margin: 0;
+}
+
+.vb-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.vb-header__actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.vb-main {
+  min-height: 0;
+  overflow: hidden;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.vb-col {
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Mobile portrait tab visibility */
+.vb-col[data-active="false"] {
+  display: none;
+}
+
+.vb-bottom-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 6px 8px;
+  background: var(--bg-paper);
+  border-top: 2px solid var(--ink-border);
+}
+
+.vb-nav-btn {
+  padding: 8px 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-ash);
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.vb-nav-btn.is-active {
+  background: var(--bg-elevated);
+  color: var(--accent-amber);
+  border-color: var(--accent-amber);
+}
+
+/* Battle Arena Stage */
+.vb-arena {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background:
+    linear-gradient(180deg, rgba(11, 10, 14, 0.55) 0%, rgba(11, 10, 14, 0.88) 100%),
+    url('/assets/bg-road-motel.svg') center/cover no-repeat;
+}
+
+.vb-vfx-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.vb-arena__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vb-monster-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(16, 14, 20, 0.86);
+  border: 2px solid var(--ink-border);
+  border-radius: var(--radius-md);
+  padding: 10px;
+}
+
+.vb-portrait {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--ink-black);
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--bg-obsidian);
+}
+
+.vb-portrait--sm {
+  width: 48px;
+  height: 48px;
+}
+
+.vb-squad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 8px;
+}
+
+.vb-unit-card {
+  background: rgba(22, 20, 28, 0.92);
+  border: 2px solid var(--ink-border);
+  border-radius: var(--radius-md);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vb-unit-card__head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.vb-card-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vb-card-chip {
+  background: var(--bg-inset);
+  border: 1px solid var(--ink-border);
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 0.74rem;
+}
+
+.vb-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.vb-log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 0.78rem;
+}
+
+.vb-log-item {
+  padding: 4px 8px;
+  border-left: 3px solid var(--ink-border);
+  background: var(--bg-inset);
+  border-radius: 0 4px 4px 0;
+}
+
+.vb-log-item--amber { border-left-color: var(--accent-amber); }
+.vb-log-item--crimson { border-left-color: var(--accent-crimson); }
+.vb-log-item--teal { border-left-color: var(--accent-teal); }
+
+/* Modals & Drawers */
+.vb-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 4, 7, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 40;
+}
+
+.vb-modal {
+  width: min(520px, 100%);
+  max-height: 88dvh;
+  overflow-y: auto;
+}
+
+/* Mobile Landscape Compact Dual-Pane */
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 1023px) {
+  .vb-header { padding: 4px 10px; }
+  .vb-main {
+    grid-template-columns: 1.25fr 1fr;
+    padding: 6px;
+    gap: 8px;
+  }
+  .vb-col[data-role="hunt"] {
+    display: flex !important;
+  }
+  .vb-col[data-role="side"] {
+    display: flex !important;
+  }
+  .vb-portrait { width: 52px; height: 52px; }
+}
+
+/* Desktop 3-Column Command Center */
+@media (min-width: 1024px) {
+  .vb-shell {
+    grid-template-rows: auto 1fr;
+  }
+  .vb-bottom-nav {
+    display: none;
+  }
+  .vb-main {
+    grid-template-columns: 310px 1fr 340px;
+    padding: 12px;
+    gap: 12px;
+  }
+  .vb-col {
+    display: flex !important;
+  }
+}
+
+/* GM Drawer & Admin Studio */
+.vb-gm-toggle {
+  position: fixed;
+  right: 12px;
+  bottom: 66px;
+  z-index: 50;
+}
+
+@media (min-width: 1024px) {
+  .vb-gm-toggle { bottom: 14px; }
+}
+
+.vb-gm-drawer {
+  position: fixed;
+  right: 12px;
+  top: 58px;
+  bottom: 62px;
+  width: min(360px, calc(100vw - 24px));
+  z-index: 55;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vb-admin-shell {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--bg-obsidian);
+}
+
+.vb-admin-body {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+@media (max-width: 767px) {
+  .vb-admin-body {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+}
+
+.vb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.vb-field label {
+  font-size: 0.78rem;
+  color: var(--text-ash);
+  font-weight: 600;
+}
+
+.vb-input {
+  background: var(--bg-inset);
+  border: 1px solid var(--ink-border);
+  border-radius: var(--radius-sm);
+  padding: 7px 9px;
+  color: var(--text-bone);
+  font-size: 0.86rem;
+}

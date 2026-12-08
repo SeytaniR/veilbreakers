@@ -1,0 +1,23 @@
+{
+  "canBeLost": false,
+  "balance": {
+    "offlineCapHours": 8,
+    "offlineRewardMultiplier": 0.45,
+    "offlineHuntIntervalSec": 300,
+    "weaknessDamageMultiplier": 1.6,
+    "desertionLoyaltyThreshold": 25,
+    "desertionBaseChance": 0.35,
+    "puristPenaltyPerSupernatural": 12,
+    "recruitRefreshCostSilver": 40,
+    "passiveClueIntervalSec": 6,
+    "activeInvestigateCooldownSec": 2.5,
+    "saveSchemaVersion": 1
+  },
+  "security": {
+    "pinSalt": "vb-noir-salt-v1",
+    "gmPinHash": "bdeedead02a1047e174fb78e628fdda6ee4f6c3cbd59363c614cd3c5b15dfcb7",
+    "adminPinHash": "d4d961cb7f00353eaf363247e16614b57a852db047575738814f91d6202ec138",
+    "maxPinAttempts": 5,
+    "lockoutSeconds": 30
+  }
+}

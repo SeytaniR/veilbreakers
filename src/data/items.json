@@ -1,0 +1,56 @@
+[
+  {
+    "id": "silver_shells",
+    "nameKey": "item.silver_shells.name",
+    "descKey": "item.silver_shells.desc",
+    "type": "consumable",
+    "effect": { "kind": "burst_damage", "amount": 95, "tag": "silver" },
+    "costSilver": 35,
+    "canBeLost": true
+  },
+  {
+    "id": "salt_flare",
+    "nameKey": "item.salt_flare.name",
+    "descKey": "item.salt_flare.desc",
+    "type": "consumable",
+    "effect": { "kind": "squad_shield", "amount": 55, "tag": "salt" },
+    "costSilver": 30,
+    "canBeLost": true
+  },
+  {
+    "id": "holy_vial",
+    "nameKey": "item.holy_vial.name",
+    "descKey": "item.holy_vial.desc",
+    "type": "consumable",
+    "effect": { "kind": "squad_heal", "amount": 60, "tag": "holy" },
+    "costSilver": 40,
+    "canBeLost": true
+  },
+  {
+    "id": "iron_codex",
+    "nameKey": "item.iron_codex.name",
+    "descKey": "item.iron_codex.desc",
+    "type": "relic",
+    "effect": { "kind": "passive_clue_bonus", "amount": 0.25 },
+    "costSilver": 180,
+    "canBeLost": false
+  },
+  {
+    "id": "veil_lantern",
+    "nameKey": "item.veil_lantern.name",
+    "descKey": "item.veil_lantern.desc",
+    "type": "relic",
+    "effect": { "kind": "passive_atk_bonus", "amount": 0.15 },
+    "costSilver": 240,
+    "canBeLost": false
+  },
+  {
+    "id": "bunker_key",
+    "nameKey": "item.bunker_key.name",
+    "descKey": "item.bunker_key.desc",
+    "type": "relic",
+    "effect": { "kind": "loyalty_stabilizer", "amount": 0.35 },
+    "costSilver": 310,
+    "canBeLost": false
+  }
+]

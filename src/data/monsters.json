@@ -1,0 +1,68 @@
+[
+  {
+    "id": "roadside_wraith",
+    "nameKey": "monster.roadside_wraith.name",
+    "descKey": "monster.roadside_wraith.desc",
+    "isBoss": false,
+    "weaknesses": ["salt", "iron"],
+    "baseStats": { "hp": 180, "atk": 14, "attackIntervalSec": 2.3 },
+    "rewards": { "silver": 45, "intel": 18, "influence": 8 },
+    "portrait": "/assets/monster-wraith.svg",
+    "canBeLost": false
+  },
+  {
+    "id": "ash_werewolf",
+    "nameKey": "monster.ash_werewolf.name",
+    "descKey": "monster.ash_werewolf.desc",
+    "isBoss": false,
+    "weaknesses": ["silver", "blood"],
+    "baseStats": { "hp": 225, "atk": 18, "attackIntervalSec": 2.1 },
+    "rewards": { "silver": 58, "intel": 20, "influence": 11 },
+    "portrait": "/assets/monster-wraith.svg",
+    "canBeLost": false
+  },
+  {
+    "id": "hollow_vampire",
+    "nameKey": "monster.hollow_vampire.name",
+    "descKey": "monster.hollow_vampire.desc",
+    "isBoss": false,
+    "weaknesses": ["silver", "holy"],
+    "baseStats": { "hp": 240, "atk": 19, "attackIntervalSec": 2.0 },
+    "rewards": { "silver": 65, "intel": 22, "influence": 13 },
+    "portrait": "/assets/ally-vampire.svg",
+    "canBeLost": false
+  },
+  {
+    "id": "mire_ghoul",
+    "nameKey": "monster.mire_ghoul.name",
+    "descKey": "monster.mire_ghoul.desc",
+    "isBoss": false,
+    "weaknesses": ["iron", "salt"],
+    "baseStats": { "hp": 205, "atk": 16, "attackIntervalSec": 2.2 },
+    "rewards": { "silver": 52, "intel": 19, "influence": 10 },
+    "portrait": "/assets/monster-wraith.svg",
+    "canBeLost": false
+  },
+  {
+    "id": "abyssal_herald",
+    "nameKey": "monster.abyssal_herald.name",
+    "descKey": "monster.abyssal_herald.desc",
+    "isBoss": true,
+    "weaknesses": ["holy", "salt", "silver"],
+    "baseStats": { "hp": 460, "atk": 26, "attackIntervalSec": 2.0 },
+    "rewards": { "silver": 160, "intel": 40, "influence": 35 },
+    "portrait": "/assets/boss-abyssal.svg",
+    "canBeLost": false
+  },
+  {
+    "id": "veil_architect",
+    "nameKey": "monster.veil_architect.name",
+    "descKey": "monster.veil_architect.desc",
+    "isBoss": true,
+    "weaknesses": ["veil", "iron", "holy"],
+    "baseStats": { "hp": 520, "atk": 29, "attackIntervalSec": 1.95 },
+    "rewards": { "silver": 190, "intel": 48, "influence": 42 },
+    "portrait": "/assets/boss-abyssal.svg",
+    "canBeLost": false
+  }
+]

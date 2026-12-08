@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="lanternGlow" cx="28%" cy="62%" r="65%">
+      <stop offset="0%" stop-color="#e29b38" stop-opacity="0.78"/>
+      <stop offset="42%" stop-color="#6c451d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b0a0e"/>
+    </radialGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.2" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#lanternGlow)"/>
+  <!-- Arcane mist -->
+  <path d="M18 160 Q85 110 130 140 T235 120" fill="none" stroke="#3ec2b2" stroke-width="3" opacity="0.26"/>
+  <!-- Wool coat -->
+  <path d="M32 256 L58 164 L128 148 L198 164 L224 256 Z" fill="#181520" stroke="#000" stroke-width="4"/>
+  <path d="M98 152 L128 196 L158 152" fill="#2a2436" stroke="#000" stroke-width="3"/>
+  <!-- Head & glasses glint -->
+  <path d="M98 92 C98 56, 158 56, 158 92 C158 122, 144 140, 128 140 C112 140, 98 122, 98 92 Z" fill="#d8cfc3" stroke="#000" stroke-width="4"/>
+  <path d="M95 84 C104 48, 162 48, 162 84 C146 72, 114 70, 95 84 Z" fill="#0a090e"/>
+  <circle cx="114" cy="96" r="10" fill="#101016" stroke="#e29b38" stroke-width="2"/>
+  <circle cx="142" cy="96" r="10" fill="#101016" stroke="#e29b38" stroke-width="2"/>
+  <line x1="124" y1="96" x2="132" y2="96" stroke="#e29b38" stroke-width="2"/>
+  <!-- Iron-bound codex -->
+  <rect x="148" y="168" width="56" height="72" rx="4" fill="#2e201d" stroke="#000" stroke-width="3.5"/>
+  <rect x="154" y="176" width="44" height="56" fill="none" stroke="#b8c4d4" stroke-width="1.5"/>
+  <circle cx="176" cy="204" r="12" fill="none" stroke="#e29b38" stroke-width="2"/>
+  <!-- Glowing brass lantern -->
+  <rect x="52" y="146" width="32" height="44" rx="4" fill="#e29b38" stroke="#000" stroke-width="3.5"/>
+  <polygon points="48,146 88,146 68,128" fill="#2c241b" stroke="#000" stroke-width="3"/>
+  <line x1="68" y1="146" x2="68" y2="190" stroke="#000" stroke-width="2.5"/>
+  <rect width="256" height="256" fill="url(#hatch)" opacity="0.35"/>
+</svg>

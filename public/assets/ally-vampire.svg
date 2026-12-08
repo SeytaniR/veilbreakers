@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="crimsonRim" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#c83746" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#221219" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09080c"/>
+    </radialGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.4" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#crimsonRim)"/>
+  <!-- High leather collar & coat -->
+  <path d="M26 256 L52 162 L92 146 L128 164 L164 146 L204 162 L230 256 Z" fill="#120f15" stroke="#000" stroke-width="4"/>
+  <polygon points="72,158 84,96 106,144" fill="#1c151e" stroke="#c83746" stroke-opacity="0.5" stroke-width="2"/>
+  <polygon points="184,158 172,96 150,144" fill="#1c151e" stroke="#c83746" stroke-opacity="0.5" stroke-width="2"/>
+  <!-- Pale shadowed face -->
+  <path d="M98 92 C98 54, 158 54, 158 92 C158 124, 142 146, 128 146 C114 146, 98 124, 98 92 Z" fill="#cfc7ce" stroke="#000" stroke-width="4"/>
+  <path d="M96 86 C100 44, 160 44, 160 88 C144 68, 128 78, 128 78 C128 78, 112 68, 96 86 Z" fill="#07060a"/>
+  <!-- Piercing crimson eyes -->
+  <path d="M104 90 L122 96 L108 102 Z" fill="#c83746"/>
+  <path d="M152 90 L134 96 L148 102 Z" fill="#c83746"/>
+  <circle cx="113" cy="96" r="2.2" fill="#ece6d8"/>
+  <circle cx="143" cy="96" r="2.2" fill="#ece6d8"/>
+  <!-- Subtle fangs -->
+  <path d="M116 124 L140 124" stroke="#000" stroke-width="2.5"/>
+  <polygon points="120,124 123,131 126,124" fill="#ece6d8"/>
+  <polygon points="130,124 133,131 136,124" fill="#ece6d8"/>
+  <rect width="256" height="256" fill="url(#hatch)" opacity="0.4"/>
+</svg>

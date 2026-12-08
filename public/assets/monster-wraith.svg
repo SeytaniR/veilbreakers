@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="spectralMist" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#3ec2b2" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#122126" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#07070a"/>
+    </radialGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.3" stroke-opacity="0.48"/>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#spectralMist)"/>
+  <!-- Tattered shroud & tendrils -->
+  <path d="M62 256 L78 142 C78 72, 102 42, 128 42 C154 42, 178 72, 178 142 L194 256 L160 228 L142 256 L128 220 L114 256 L96 228 Z" fill="#0d1115" stroke="#000" stroke-width="4"/>
+  <!-- Skull-like shadowed hollow -->
+  <ellipse cx="128" cy="100" rx="28" ry="34" fill="#050608"/>
+  <circle cx="116" cy="96" r="6" fill="#3ec2b2"/>
+  <circle cx="140" cy="96" r="6" fill="#3ec2b2"/>
+  <circle cx="116" cy="96" r="2.5" fill="#ece6d8"/>
+  <circle cx="140" cy="96" r="2.5" fill="#ece6d8"/>
+  <!-- Clawed hands reaching out -->
+  <path d="M52 178 L86 146 L94 156 L66 196 Z" fill="#182226" stroke="#000" stroke-width="3"/>
+  <path d="M204 178 L170 146 L162 156 L190 196 Z" fill="#182226" stroke="#000" stroke-width="3"/>
+  <path d="M52 178 L34 166 M56 184 L36 182 M60 190 L42 198" stroke="#3ec2b2" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M204 178 L222 166 M200 184 L220 182 M196 190 L214 198" stroke="#3ec2b2" stroke-width="2.5" stroke-linecap="round"/>
+  <rect width="256" height="256" fill="url(#hatch)" opacity="0.4"/>
+</svg>

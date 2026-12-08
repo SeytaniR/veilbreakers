@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="abyssGlow" cx="50%" cy="45%" r="68%">
+      <stop offset="0%" stop-color="#c83746" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#2b0d14" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#07060a"/>
+    </radialGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.4" stroke-opacity="0.48"/>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#abyssGlow)"/>
+  <!-- Original geometric occult rings -->
+  <circle cx="128" cy="112" r="88" fill="none" stroke="#c83746" stroke-width="2.5" stroke-dasharray="12 8"/>
+  <polygon points="128,24 204,156 52,156" fill="none" stroke="#e29b38" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Towering horned silhouette -->
+  <path d="M34 256 L62 146 L98 124 L158 124 L194 146 L222 256 Z" fill="#09070c" stroke="#000" stroke-width="4"/>
+  <!-- Jagged black iron horns -->
+  <path d="M104 72 L64 24 L82 88 Z" fill="#17131d" stroke="#000" stroke-width="3.5"/>
+  <path d="M152 72 L192 24 L174 88 Z" fill="#17131d" stroke="#000" stroke-width="3.5"/>
+  <path d="M118 68 L128 32 L138 68 Z" fill="#17131d" stroke="#c83746" stroke-width="2"/>
+  <!-- Visage -->
+  <path d="M98 92 C98 62, 158 62, 158 92 C158 126, 142 146, 128 146 C114 146, 98 126, 98 92 Z" fill="#130f18" stroke="#c83746" stroke-width="2.5"/>
+  <!-- Three burning crimson eyes -->
+  <ellipse cx="112" cy="100" rx="7" ry="4" fill="#c83746"/>
+  <ellipse cx="144" cy="100" rx="7" ry="4" fill="#c83746"/>
+  <ellipse cx="128" cy="84" rx="4" ry="7" fill="#e29b38"/>
+  <rect width="256" height="256" fill="url(#hatch)" opacity="0.4"/>
+</svg>

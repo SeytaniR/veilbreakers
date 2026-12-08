@@ -1,0 +1,42 @@
+{
+  "canBeLost": false,
+  "casePrefixes": [
+    "case.prefix.crimson",
+    "case.prefix.hollow",
+    "case.prefix.silent",
+    "case.prefix.ashen",
+    "case.prefix.shattered",
+    "case.prefix.black"
+  ],
+  "caseNouns": [
+    "case.noun.motel",
+    "case.noun.crossroads",
+    "case.noun.chapel",
+    "case.noun.railroad",
+    "case.noun.asylum",
+    "case.noun.harbor"
+  ],
+  "locations": [
+    "case.loc.route9",
+    "case.loc.pinewood",
+    "case.loc.redriver",
+    "case.loc.blackmill",
+    "case.loc.oldquarry",
+    "case.loc.fogbay"
+  ],
+  "clueTemplates": [
+    "case.clue.salt_tracks",
+    "case.clue.cold_spots",
+    "case.clue.torn_journal",
+    "case.clue.silver_scars",
+    "case.clue.ash_circle",
+    "case.clue.static_radio"
+  ],
+  "twistModifiers": [
+    { "id": "blood_moon", "nameKey": "case.twist.blood_moon", "atkMult": 1.15, "hpMult": 1.0, "rewardMult": 1.2 },
+    { "id": "dense_fog", "nameKey": "case.twist.dense_fog", "atkMult": 1.0, "hpMult": 1.15, "rewardMult": 1.15 },
+    { "id": "veil_surge", "nameKey": "case.twist.veil_surge", "atkMult": 1.1, "hpMult": 1.1, "rewardMult": 1.25 },
+    { "id": "quiet_night", "nameKey": "case.twist.quiet_night", "atkMult": 0.95, "hpMult": 0.95, "rewardMult": 1.0 }
+  ],
+  "bossPool": ["abyssal_herald", "veil_architect"]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "crew",
+    "rank": 1,
+    "nameKey": "org.crew.name",
+    "descKey": "org.crew.desc",
+    "maxSquadSize": 2,
+    "offlineBonusMultiplier": 1.0,
+    "investigationBonus": 1.0,
+    "unlockCost": { "silver": 0, "influence": 0, "minChapter": 1 },
+    "badgeIcon": "🧭",
+    "canBeLost": false
+  },
+  {
+    "id": "faction",
+    "rank": 2,
+    "nameKey": "org.faction.name",
+    "descKey": "org.faction.desc",
+    "maxSquadSize": 3,
+    "offlineBonusMultiplier": 1.2,
+    "investigationBonus": 1.15,
+    "unlockCost": { "silver": 160, "influence": 35, "minChapter": 2 },
+    "badgeIcon": "🕯️",
+    "canBeLost": false
+  },
+  {
+    "id": "guild",
+    "rank": 3,
+    "nameKey": "org.guild.name",
+    "descKey": "org.guild.desc",
+    "maxSquadSize": 4,
+    "offlineBonusMultiplier": 1.45,
+    "investigationBonus": 1.35,
+    "unlockCost": { "silver": 480, "influence": 110, "minChapter": 4 },
+    "badgeIcon": "📜",
+    "canBeLost": false
+  },
+  {
+    "id": "bunker",
+    "rank": 4,
+    "nameKey": "org.bunker.name",
+    "descKey": "org.bunker.desc",
+    "maxSquadSize": 5,
+    "offlineBonusMultiplier": 1.75,
+    "investigationBonus": 1.6,
+    "unlockCost": { "silver": 1200, "influence": 260, "minChapter": 7 },
+    "badgeIcon": "🗝️",
+    "canBeLost": false
+  },
+  {
+    "id": "codex_order",
+    "rank": 5,
+    "nameKey": "org.codex_order.name",
+    "descKey": "org.codex_order.desc",
+    "maxSquadSize": 6,
+    "offlineBonusMultiplier": 2.2,
+    "investigationBonus": 2.0,
+    "unlockCost": { "silver": 2800, "influence": 600, "minChapter": 10 },
+    "badgeIcon": "👁️",
+    "canBeLost": false
+  }
+]
